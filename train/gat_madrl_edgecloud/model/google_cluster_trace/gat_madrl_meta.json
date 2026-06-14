@@ -1,0 +1,12 @@
+{
+  "actor_type": "cooperative_gat",
+  "node_dim": 16,
+  "global_dim": 114,
+  "gat_hidden_dim": 96,
+  "gat_heads": 4,
+  "server_m": 5,
+  "delay": 100.0,
+  "algorithm": "Cooperative GAT-MADRL",
+  "algo": "gat_madrl",
+  "dataset": "google_cluster_trace"
+}

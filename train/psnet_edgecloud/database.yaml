@@ -1,0 +1,7 @@
+#mysql:
+  #host: localhost
+  #user: root
+  #passwd: root
+  
+database_type: 'sqlite'
+database_file: 'C:\Users\ausu\Desktop\Academic Research\TaskScheduling-EoH--main\edge_task_scheduling.db'

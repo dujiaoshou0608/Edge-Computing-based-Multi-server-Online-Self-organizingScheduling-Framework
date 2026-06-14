@@ -1,0 +1,10 @@
+sqlite:
+  database_file: edge_task_scheduling.db
+
+mysql:
+  host: localhost
+  port: 3306
+  user: "root"
+  password: "Wangyang559966"
+  database: edge_task_scheduling
+  charset: "utf8mb4"

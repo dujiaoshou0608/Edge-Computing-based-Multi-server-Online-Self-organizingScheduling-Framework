@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="399cb4d5-98f9-47db-95b2-7a87231860df" name="浪潮下" url="http://10.254.1.7/">
+        <fileTransfer host="10.254.1.7" port="22" rootFolder="/home/inspur/jiangdelun/EdgeTaskScheduling/edge_cloud" accessType="SFTP">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+          <option name="port" value="22" />
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
